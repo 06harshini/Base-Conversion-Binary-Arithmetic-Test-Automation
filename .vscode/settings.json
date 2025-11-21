@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "random": "cpp",
+        "cmath": "cpp",
+        "stdexcept": "cpp",
+        "functional": "cpp",
+        "ostream": "cpp"
+    }
+}

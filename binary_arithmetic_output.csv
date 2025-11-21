@@ -1,0 +1,16 @@
+num1,num2,representation,operation,bit_width,result,overflow,error
+0101,0011,unsigned,add,8,00001000,False,
+1100,1010,unsigned,sub,8,00000010,False,
+0110,0011,unsigned,mul,8,00010010,False,
+00001010,00000010,signed_magnitude,add,8,00001100,False,
+10001111,00000001,signed_magnitude,sub,8,10010000,False,
+00001010,00000101,signed_magnitude,mul,8,000110010,False,
+11111111,00000001,ones_complement,add,8,00000001,False,
+10000001,00000001,ones_complement,sub,8,10000000,False,
+00000111,00000001,ones_complement,mul,8,0111,False,
+00000110,00000010,twos_complement,add,8,00001000,False,
+11101110,00000010,twos_complement,sub,8,11101100,False,
+11111001,00000011,twos_complement,mul,8,11101011,False,
+00000001,00000000,unsigned,div,8,,False,division by zero
+11111111,00000000,twos_complement,div,8,,False,division by zero
+00001000,00000100,signed_magnitude,div,8,Q:010 R:00,False,
